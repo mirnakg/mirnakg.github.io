@@ -298,7 +298,7 @@
       <h3 class="group-title">Neuroscience</h3>
       <div class="gallery">
 
-        <div class="art-card" data-keywords="astrocyte astroglia glial cell GFAP star-shaped blood-brain barrier tripartite synapse reactive astrogliosis glutamate uptake end-feet CNS glia">
+        <div class="art-card" data-keywords="astrocyte astrocytes astroglia glial cell glial cells brain cell brain cells CNS cell GFAP star-shaped blood-brain barrier tripartite synapse reactive astrogliosis glutamate uptake end-feet glia neuroscience">
           <div class="art-preview">
             <img src="images/scientific-art/astrocyte.png" alt="Astrocyte illustration">
           </div>
@@ -308,7 +308,7 @@
           </div>
         </div>
 
-        <div class="art-card" data-keywords="neuron nerve cell soma axon dendrite synapse action potential myelin sheath nodes of Ranvier synaptic terminal presynaptic postsynaptic">
+        <div class="art-card" data-keywords="neuron neurons nerve cell nerve cells brain cell brain cells axon dendrite dendrites synapse synapses action potential myelin sheath nodes of Ranvier synaptic terminal presynaptic postsynaptic soma neuroscience">
           <div class="art-preview">
             <img src="images/scientific-art/neuron.png" alt="Neuron illustration">
           </div>
@@ -318,7 +318,7 @@
           </div>
         </div>
 
-        <div class="art-card" data-keywords="oligodendrocyte myelin myelination OPC oligodendrocyte precursor white matter multiple sclerosis demyelination myelin basic protein MBP CNS glia">
+        <div class="art-card" data-keywords="oligodendrocyte oligodendrocytes myelin myelination OPC oligodendrocyte precursor glial cell glial cells brain cell brain cells white matter multiple sclerosis demyelination myelin basic protein MBP CNS glia neuroscience">
           <div class="art-preview">
             <img src="images/scientific-art/oligodendrocytes.png" alt="Oligodendrocyte illustration">
           </div>
@@ -328,7 +328,7 @@
           </div>
         </div>
 
-        <div class="art-card" data-keywords="microglia brain-resident macrophage ramified activated neuroinflammation phagocytosis amyloid plaque TLR surveillance neurodegeneration CNS immune">
+        <div class="art-card" data-keywords="microglia microglial cell microglial cells brain cell brain cells brain immune cell immune cells CNS macrophage ramified activated neuroinflammation phagocytosis amyloid plaque TLR surveillance neurodegeneration neuroscience glial cell">
           <div class="art-preview">
             <img src="images/scientific-art/microglia.png" alt="Microglia illustration">
           </div>
@@ -459,7 +459,9 @@
       const title    = card.querySelector('.art-title')?.textContent.toLowerCase() ?? '';
       const desc     = card.querySelector('.art-desc')?.textContent.toLowerCase() ?? '';
       const keywords = (card.dataset.keywords ?? '').toLowerCase();
-      const match = !q || title.includes(q) || desc.includes(q) || keywords.includes(q);
+      const haystack = title + ' ' + desc + ' ' + keywords;
+      const words = q.split(/\s+/).filter(Boolean);
+      const match = !q || words.every(w => haystack.includes(w));
       card.style.display = match ? '' : 'none';
       if (match) visible++;
     });
