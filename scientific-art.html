@@ -281,7 +281,7 @@
 
   <div class="gallery" id="gallery">
 
-    <div class="art-card">
+    <div class="art-card" data-keywords="astrocyte glia glial cell brain cell neuroscience CNS central nervous system star-shaped astroglia support cell neurodegenerative brain spinal cord nervous system biology">
       <div class="art-preview">
         <img src="images/scientific-art/astrocyte.png" alt="Astrocyte illustration">
       </div>
@@ -292,7 +292,7 @@
       </div>
     </div>
 
-    <div class="art-card">
+    <div class="art-card" data-keywords="neuron nerve cell brain cell axon dendrite synapse neuroscience CNS action potential nervous system neural spike electrophysiology cortex">
       <div class="art-preview">
         <img src="images/scientific-art/neuron.png" alt="Neuron illustration">
       </div>
@@ -303,7 +303,7 @@
       </div>
     </div>
 
-    <div class="art-card">
+    <div class="art-card" data-keywords="plasmid inducible expression gene expression synthetic biology molecular biology vector promoter gene regulation DNA cloning IPTG Tet lac operon expression system recombinant construct insert backbone">
       <div class="art-preview">
         <img src="images/scientific-art/inducible_expression_plasmid.png" alt="Inducible expression plasmid illustration">
       </div>
@@ -314,7 +314,7 @@
       </div>
     </div>
 
-    <div class="art-card">
+    <div class="art-card" data-keywords="attP attB recombination site-specific recombination integrase phage lambda serine integrase DNA recombination genetic engineering synthetic biology cassette exchange RMCE Bxb1">
       <div class="art-preview">
         <img src="images/scientific-art/attP_attB_Recombination.png" alt="attP x attB Recombination illustration">
       </div>
@@ -325,7 +325,7 @@
       </div>
     </div>
 
-    <div class="art-card">
+    <div class="art-card" data-keywords="oligodendrocyte myelin myelination glial cell CNS central nervous system white matter neuroscience multiple sclerosis MS brain cell insulation axon nervous system glia">
       <div class="art-preview">
         <img src="images/scientific-art/oligodendrocytes.png" alt="Oligodendrocyte illustration">
       </div>
@@ -336,7 +336,7 @@
       </div>
     </div>
 
-    <div class="art-card">
+    <div class="art-card" data-keywords="microglia immune cell brain immune CNS central nervous system neuroinflammation macrophage phagocytosis neuroscience brain surveillance neurodegeneration glia ramified activated">
       <div class="art-preview">
         <img src="images/scientific-art/microglia.png" alt="Microglia illustration">
       </div>
@@ -347,7 +347,7 @@
       </div>
     </div>
 
-    <div class="art-card">
+    <div class="art-card" data-keywords="culture flask Erlenmeyer lab flask cell culture tissue culture microbiology biology lab laboratory flask liquid culture bacteria mammalian cells media fermentation growth">
       <div class="art-preview">
         <img src="images/scientific-art/culture_flasks.png" alt="Culture flasks illustration">
       </div>
@@ -358,7 +358,7 @@
       </div>
     </div>
 
-    <div class="art-card">
+    <div class="art-card" data-keywords="culture tube test tube lab tube cell culture microbiology biology lab laboratory tube liquid culture bacteria media falcon conical growth experiment">
       <div class="art-preview">
         <img src="images/scientific-art/culture_tubes.png" alt="Culture tubes illustration">
       </div>
@@ -634,9 +634,10 @@
     const cards = gallery.querySelectorAll('.art-card');
     let visible = 0;
     cards.forEach(card => {
-      const title = card.querySelector('.art-title')?.textContent.toLowerCase() ?? '';
-      const desc  = card.querySelector('.art-desc')?.textContent.toLowerCase() ?? '';
-      const match = !q || title.includes(q) || desc.includes(q);
+      const title    = card.querySelector('.art-title')?.textContent.toLowerCase() ?? '';
+      const desc     = card.querySelector('.art-desc')?.textContent.toLowerCase() ?? '';
+      const keywords = (card.dataset.keywords ?? '').toLowerCase();
+      const match = !q || title.includes(q) || desc.includes(q) || keywords.includes(q);
       card.style.display = match ? '' : 'none';
       if (match) visible++;
     });
