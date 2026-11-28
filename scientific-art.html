@@ -150,6 +150,19 @@
       padding: 2rem 0;
     }
 
+    /* ── groups ── */
+    .art-group { margin-bottom: 3.5rem; }
+    .group-title {
+      font-size: 0.65rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--border);
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
     /* ── contribute button ── */
     .contribute-btn {
       display: inline-block;
@@ -279,314 +292,132 @@
   </div>
   <p class="no-results" id="noResults">No illustrations match your search.</p>
 
-  <div class="gallery" id="gallery">
+  <div id="gallery">
 
-    <div class="art-card" data-keywords="astrocyte astroglia glial cell GFAP star-shaped blood-brain barrier tripartite synapse reactive astrogliosis glutamate uptake end-feet CNS glia">
-      <div class="art-preview">
-        <img src="images/scientific-art/astrocyte.png" alt="Astrocyte illustration">
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Astrocyte</h2>
-        <p class="art-desc">Astrocyte</p>
-        <a href="illustrations/astrocyte.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
+    <section class="art-group" id="group-neuroscience">
+      <h3 class="group-title">Neuroscience</h3>
+      <div class="gallery">
 
-    <div class="art-card" data-keywords="neuron nerve cell soma axon dendrite synapse action potential myelin sheath nodes of Ranvier synaptic terminal presynaptic postsynaptic">
-      <div class="art-preview">
-        <img src="images/scientific-art/neuron.png" alt="Neuron illustration">
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Neuron</h2>
-        <p class="art-desc">Neuron</p>
-        <a href="illustrations/neuron.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
+        <div class="art-card" data-keywords="astrocyte astroglia glial cell GFAP star-shaped blood-brain barrier tripartite synapse reactive astrogliosis glutamate uptake end-feet CNS glia">
+          <div class="art-preview">
+            <img src="images/scientific-art/astrocyte.png" alt="Astrocyte illustration">
+          </div>
+          <div class="art-info">
+            <h2 class="art-title">Astrocyte</h2>
+            <p class="art-desc">Astrocyte</p>
+            <a href="illustrations/astrocyte.ai" download class="download-btn">Download .ai</a>
+          </div>
+        </div>
 
-    <div class="art-card" data-keywords="plasmid inducible expression lac promoter IPTG T7 promoter antibiotic resistance origin of replication multiple cloning site gene expression cassette recombinant vector">
-      <div class="art-preview">
-        <img src="images/scientific-art/inducible_expression_plasmid.png" alt="Inducible expression plasmid illustration">
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Inducible expression plasmid</h2>
-        <p class="art-desc">Inducible expression plasmid</p>
-        <a href="illustrations/inducible_expression_plasmid.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
+        <div class="art-card" data-keywords="neuron nerve cell soma axon dendrite synapse action potential myelin sheath nodes of Ranvier synaptic terminal presynaptic postsynaptic">
+          <div class="art-preview">
+            <img src="images/scientific-art/neuron.png" alt="Neuron illustration">
+          </div>
+          <div class="art-info">
+            <h2 class="art-title">Neuron</h2>
+            <p class="art-desc">Neuron</p>
+            <a href="illustrations/neuron.ai" download class="download-btn">Download .ai</a>
+          </div>
+        </div>
 
-    <div class="art-card" data-keywords="attP attB attL attR serine integrase Bxb1 phage integration site-specific recombination recombinase landing pad cassette exchange RMCE">
-      <div class="art-preview">
-        <img src="images/scientific-art/attP_attB_Recombination.png" alt="attP x attB Recombination illustration">
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">attP x attB Recombination</h2>
-        <p class="art-desc">attP x attB Recombination</p>
-        <a href="illustrations/attP_attB_Recombination.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
+        <div class="art-card" data-keywords="oligodendrocyte myelin myelination OPC oligodendrocyte precursor white matter multiple sclerosis demyelination myelin basic protein MBP CNS glia">
+          <div class="art-preview">
+            <img src="images/scientific-art/oligodendrocytes.png" alt="Oligodendrocyte illustration">
+          </div>
+          <div class="art-info">
+            <h2 class="art-title">Oligodendrocyte</h2>
+            <p class="art-desc">Oligodendrocyte</p>
+            <a href="illustrations/oligodendrocytes.ai" download class="download-btn">Download .ai</a>
+          </div>
+        </div>
 
-    <div class="art-card" data-keywords="oligodendrocyte myelin myelination OPC oligodendrocyte precursor white matter multiple sclerosis demyelination myelin basic protein MBP CNS glia">
-      <div class="art-preview">
-        <img src="images/scientific-art/oligodendrocytes.png" alt="Oligodendrocyte illustration">
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Oligodendrocyte</h2>
-        <p class="art-desc">Oligodendrocyte</p>
-        <a href="illustrations/oligodendrocytes.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
+        <div class="art-card" data-keywords="microglia brain-resident macrophage ramified activated neuroinflammation phagocytosis amyloid plaque TLR surveillance neurodegeneration CNS immune">
+          <div class="art-preview">
+            <img src="images/scientific-art/microglia.png" alt="Microglia illustration">
+          </div>
+          <div class="art-info">
+            <h2 class="art-title">Microglia</h2>
+            <p class="art-desc">Microglia</p>
+            <a href="illustrations/microglia.ai" download class="download-btn">Download .ai</a>
+          </div>
+        </div>
 
-    <div class="art-card" data-keywords="microglia brain-resident macrophage ramified activated neuroinflammation phagocytosis amyloid plaque TLR surveillance neurodegeneration CNS immune">
-      <div class="art-preview">
-        <img src="images/scientific-art/microglia.png" alt="Microglia illustration">
       </div>
-      <div class="art-info">
-        <h2 class="art-title">Microglia</h2>
-        <p class="art-desc">Microglia</p>
-        <a href="illustrations/microglia.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
+    </section>
 
-    <div class="art-card" data-keywords="culture flask Erlenmeyer bacterial culture shaker flask liquid broth LB media overnight culture microbiology flask">
-      <div class="art-preview">
-        <img src="images/scientific-art/culture_flasks.png" alt="Culture flasks illustration">
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Culture Flasks</h2>
-        <p class="art-desc">Culture flasks</p>
-        <a href="illustrations/culture_flasks.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
+    <section class="art-group" id="group-molecular-biology">
+      <h3 class="group-title">Molecular Biology</h3>
+      <div class="gallery">
 
-    <div class="art-card" data-keywords="culture tube test tube bacterial culture overnight culture LB broth glass tube microbiology tube rack inoculation">
-      <div class="art-preview">
-        <img src="images/scientific-art/culture_tubes.png" alt="Culture tubes illustration">
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Culture Tubes</h2>
-        <p class="art-desc">Culture tubes</p>
-        <a href="illustrations/culture_tubes.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
+        <div class="art-card" data-keywords="plasmid inducible expression lac promoter IPTG T7 promoter antibiotic resistance origin of replication multiple cloning site gene expression cassette recombinant vector">
+          <div class="art-preview">
+            <img src="images/scientific-art/inducible_expression_plasmid.png" alt="Inducible expression plasmid illustration">
+          </div>
+          <div class="art-info">
+            <h2 class="art-title">Inducible expression plasmid</h2>
+            <p class="art-desc">Inducible expression plasmid</p>
+            <a href="illustrations/inducible_expression_plasmid.ai" download class="download-btn">Download .ai</a>
+          </div>
+        </div>
 
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-08.png" alt="Description of piece 08"> -->
-        <div class="placeholder-label">Preview</div>
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 08</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-08.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
+        <div class="art-card" data-keywords="attP attB attL attR serine integrase Bxb1 phage integration site-specific recombination recombinase landing pad cassette exchange RMCE">
+          <div class="art-preview">
+            <img src="images/scientific-art/attP_attB_Recombination.png" alt="attP x attB Recombination illustration">
+          </div>
+          <div class="art-info">
+            <h2 class="art-title">attP x attB Recombination</h2>
+            <p class="art-desc">attP x attB Recombination</p>
+            <a href="illustrations/attP_attB_Recombination.ai" download class="download-btn">Download .ai</a>
+          </div>
+        </div>
 
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-09.png" alt="Description of piece 09"> -->
-        <div class="placeholder-label">Preview</div>
       </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 09</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-09.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
+    </section>
 
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-10.png" alt="Description of piece 10"> -->
-        <div class="placeholder-label">Preview</div>
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 10</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-10.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
+    <section class="art-group" id="group-microbiology">
+      <h3 class="group-title">Microbiology</h3>
+      <div class="gallery">
 
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-11.png" alt="Description of piece 11"> -->
-        <div class="placeholder-label">Preview</div>
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 11</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-11.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
+        <div class="art-card" data-keywords="bacteria bacterial cell E. coli rod-shaped gram-negative gram-positive flagella cell wall peptidoglycan microbe prokaryote">
+          <div class="art-preview">
+            <img src="images/scientific-art/bacteria.png" alt="Bacteria illustration">
+          </div>
+          <div class="art-info">
+            <h2 class="art-title">Bacteria</h2>
+            <p class="art-desc">Bacteria</p>
+            <a href="illustrations/bacteria.ai" download class="download-btn">Download .ai</a>
+          </div>
+        </div>
 
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-12.png" alt="Description of piece 12"> -->
-        <div class="placeholder-label">Preview</div>
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 12</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-12.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
+        <div class="art-card" data-keywords="culture flask Erlenmeyer bacterial culture shaker flask liquid broth LB media overnight culture microbiology flask">
+          <div class="art-preview">
+            <img src="images/scientific-art/culture_flasks.png" alt="Culture flasks illustration">
+          </div>
+          <div class="art-info">
+            <h2 class="art-title">Culture Flasks</h2>
+            <p class="art-desc">Culture flasks</p>
+            <a href="illustrations/culture_flasks.ai" download class="download-btn">Download .ai</a>
+          </div>
+        </div>
 
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-13.png" alt="Description of piece 13"> -->
-        <div class="placeholder-label">Preview</div>
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 13</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-13.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
+        <div class="art-card" data-keywords="culture tube test tube bacterial culture overnight culture LB broth glass tube microbiology tube rack inoculation">
+          <div class="art-preview">
+            <img src="images/scientific-art/culture_tubes.png" alt="Culture tubes illustration">
+          </div>
+          <div class="art-info">
+            <h2 class="art-title">Culture Tubes</h2>
+            <p class="art-desc">Culture tubes</p>
+            <a href="illustrations/culture_tubes.ai" download class="download-btn">Download .ai</a>
+          </div>
+        </div>
 
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-14.png" alt="Description of piece 14"> -->
-        <div class="placeholder-label">Preview</div>
       </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 14</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-14.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
-
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-15.png" alt="Description of piece 15"> -->
-        <div class="placeholder-label">Preview</div>
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 15</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-15.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
-
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-16.png" alt="Description of piece 16"> -->
-        <div class="placeholder-label">Preview</div>
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 16</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-16.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
-
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-17.png" alt="Description of piece 17"> -->
-        <div class="placeholder-label">Preview</div>
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 17</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-17.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
-
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-18.png" alt="Description of piece 18"> -->
-        <div class="placeholder-label">Preview</div>
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 18</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-18.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
-
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-19.png" alt="Description of piece 19"> -->
-        <div class="placeholder-label">Preview</div>
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 19</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-19.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
-
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-20.png" alt="Description of piece 20"> -->
-        <div class="placeholder-label">Preview</div>
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 20</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-20.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
-
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-21.png" alt="Description of piece 21"> -->
-        <div class="placeholder-label">Preview</div>
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 21</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-21.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
-
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-22.png" alt="Description of piece 22"> -->
-        <div class="placeholder-label">Preview</div>
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 22</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-22.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
-
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-23.png" alt="Description of piece 23"> -->
-        <div class="placeholder-label">Preview</div>
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 23</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-23.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
-
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-24.png" alt="Description of piece 24"> -->
-        <div class="placeholder-label">Preview</div>
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 24</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-24.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
-
-    <div class="art-card">
-      <div class="art-preview">
-        <!-- Replace with: <img src="images/scientific-art/piece-25.png" alt="Description of piece 25"> -->
-        <div class="placeholder-label">Preview</div>
-      </div>
-      <div class="art-info">
-        <h2 class="art-title">Illustration 25</h2>
-        <p class="art-desc">Brief description of the subject and scientific context.</p>
-        <a href="downloads/art/piece-25.ai" download class="download-btn">Download .ai</a>
-      </div>
-    </div>
+    </section>
 
   </div>
+
 </main>
+
 
 <!-- Contribute modal -->
 <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
@@ -640,6 +471,11 @@
       const match = !q || title.includes(q) || desc.includes(q) || keywords.includes(q);
       card.style.display = match ? '' : 'none';
       if (match) visible++;
+    });
+    // Hide groups whose cards are all hidden
+    gallery.querySelectorAll('.art-group').forEach(group => {
+      const anyVisible = [...group.querySelectorAll('.art-card')].some(c => c.style.display !== 'none');
+      group.style.display = anyVisible ? '' : 'none';
     });
     noResults.style.display = visible === 0 ? 'block' : 'none';
   });
